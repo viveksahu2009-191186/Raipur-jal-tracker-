@@ -1,0 +1,7 @@
+{
+  "name": "Raipur Jal Aapurti",
+  "description": "A comprehensive community application for tracking water tanker schedules, live locations, and submitting feedback to local authorities in Raipur.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

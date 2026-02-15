@@ -1,0 +1,10 @@
+
+{
+  "appId": "com.raipurjalaapurti.tracker",
+  "appName": "Raipur Jal Aapurti",
+  "webDir": ".",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
